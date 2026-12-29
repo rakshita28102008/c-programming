@@ -8,5 +8,4 @@ Topics covered:
 - Loops
 - Arrays
 - Strings
-- Functions
 - Pointers
