@@ -1,10 +1,16 @@
 #include<stdio.h>
+#include<conio.h>
 int main()
 {
-	int n,sum;
-	printf("enter the value of n: ");
-	scanf("%d",n);
-	sum=n*(n+1)/2;
+	int i,n,sum=0;
+	printf("enter a value: ");
+	scanf("%d",&n);
+	i=0;
+	while(i<n)
+	{
+		i++;
+		sum=sum+i;
+	}
 	printf("sum=%d",sum);
 	return 0;
 }
